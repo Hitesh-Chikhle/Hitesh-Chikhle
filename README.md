@@ -3,11 +3,11 @@
 <table width="100%">
 <tr>
 <td width="64%" valign="middle">
-<p><sub>RECRUITER SIGNAL BRIEF · hitesh-chikhle</sub></p>
-<h1>hitesh-chikhle</h1>
-<h2>Frontend or full-stack engineer</h2>
-<p>Building useful software and sharing the work in public.</p>
-<p><strong>● Building and sharing work in public</strong></p>
+<p><sub>Hitesh-Chikhle</sub></p>
+<h1>Hitesh-Chikhle</h1>
+<h2>DSA | Full Stack Development</h2>
+<p>Building things that matters </p>
+<p><strong>just out of curiosity. the day it ends. I am out and publicly OUT !!!</strong></p>
 
 <p><a href="https://github.com/hitesh-chikhle">GitHub</a></p>
 </td>
@@ -22,13 +22,13 @@
 
 <table width="100%">
 <tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · Python · JavaScript · TypeScript</p></td>
+<td width="33%" valign="top"><h3>Role fit</h3><p>DSA | Development | Robotics | CAD </p></td>
 <td width="33%" valign="top"><h3>Public proof</h3><p>5 repositories · 0 stars</p></td>
 <td width="33%" valign="top"><h3>Momentum</h3><p>43 contributions · 15 active days</p></td>
 </tr>
 </table>
 
-<p><sub>Building useful software and sharing the work in public.</sub></p>
+<p><sub>LOVE TO CONNECT DIFFERENT GENRE </sub></p>
 
 <h2>Proof at a glance</h2>
 
