@@ -86,11 +86,11 @@
 
 <table width="100%">
 <tr>
-<td width="20%" align="center"><strong>Python</strong><br /><sub>37% of public code</sub></td>
-<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>26% of public code</sub></td>
-<td width="20%" align="center"><strong>TypeScript</strong><br /><sub>20% of public code</sub></td>
-<td width="20%" align="center"><strong>HTML</strong><br /><sub>9% of public code</sub></td>
-<td width="20%" align="center"><strong>CSS</strong><br /><sub>7% of public code</sub></td>
+<td width="20%" align="center"><strong>SolidWorks</strong><br /><sub><60%/sub></td>
+<td width="20%" align="center"><strong>C++</strong><br /><50%</sub></td>
+<td width="20%" align="center"><strong>HTML</strong><br /><sub>70%</sub></td>
+<td width="20%" align="center"><strong>CSS</strong><br /><sub>60%</sub></td>
+<td width="20%" align="center"><strong>Javascript</strong><br /><sub>20%</sub></td>
 </tr>
 </table>
 
